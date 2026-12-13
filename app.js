@@ -678,8 +678,11 @@
         report('hint');   // not equal: the child is shown who has the most
         nej();
         say('Nästan! Alla ska ha lika många.', true);
+        /* when the berries cannot be shared equally (8, 10), moving between plates never
+           evens them out: one has to go back into the bowl */
+        var tillSkalen = (c[0] + c[1] + c[2]) % 3 !== 0;
         efter(1500, function () {
-          if (G.fas === 'spel') say('Flytta ett bär från den som har flest.', true);
+          if (G.fas === 'spel') say(tillSkalen ? 'Lägg tillbaka ett bär i skålen, från den som har flest.' : 'Flytta ett bär från den som har flest.', true);
         });
       }
     }

@@ -21,3 +21,4 @@ Titta på tallrikarna. Vem har minst?
 Oj, så många!
 Alla bär är delade! Bra jobbat!
 Nu är det fest! Dra bären hur du vill.
+Lägg tillbaka ett bär i skålen, från den som har flest.

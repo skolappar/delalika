@@ -20,5 +20,6 @@ window.__ROST = {
  "Titta på tallrikarna. Vem har minst?": "delalika-19",
  "Oj, så många!": "delalika-20",
  "Alla bär är delade! Bra jobbat!": "delalika-21",
- "Nu är det fest! Dra bären hur du vill.": "delalika-22"
+ "Nu är det fest! Dra bären hur du vill.": "delalika-22",
+ "Lägg tillbaka ett bär i skålen, från den som har flest.": "delalika-23"
 };
